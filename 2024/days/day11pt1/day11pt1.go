@@ -15,7 +15,8 @@ func Run() {
 	lines := utils.ReadLinesFromFile("resources/day11_input.txt")
 	stones := parseStones(lines[0])
 
-	for range 25 {
+	for i := range 75 {
+		fmt.Printf("i: %d\n", i)
 		stones = blink(stones)
 	}
 	fmt.Println("Num stones:", stones.Len())
