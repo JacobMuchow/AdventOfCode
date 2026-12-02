@@ -1,9 +1,6 @@
-import { count } from "node:console";
 import { lines } from "../utils/input.ts";
 
-// Template: copy this file to dayNNptN.ts and return the answer from run().
 export function run(input: string): unknown {
-
   const countMap: Map<number, number> = new Map();
 
   for (const line of lines(input)) {
