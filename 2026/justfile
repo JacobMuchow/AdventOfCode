@@ -1,0 +1,7 @@
+# Run a solution: just run 12 2        (add --test for the sample input)
+run day part *flags:
+    @node src/main.ts {{day}} {{part}} {{flags}}
+
+# Type check all solutions
+typecheck:
+    npm run typecheck
