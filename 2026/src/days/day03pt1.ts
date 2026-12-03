@@ -5,6 +5,7 @@ export function run(input: string): unknown {
   const grid: string[][] = lines.map((line) => line.split(""));
 
   // Allow us to look up, for a given Y, the other trees in that row (list of X coords).
+  // A small optimization compared to iterating over each X coord and checking.
   const yLookup = buildYLookup(grid);
   let squareCount = 0;
 
