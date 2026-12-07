@@ -22,7 +22,8 @@ My goals/rules:
 
 ## Years
 
-- 2025 (17/24) - Java
+- 2026 (8/25 WIP) - TypeScript
+- 2025 (17/25) - Java
 - 2024 (21/50) - Go
 - 2023 (50/50 ⭐) - Python
 - 2022 - ...
@@ -35,3 +36,5 @@ My goals/rules:
 - 2015 (50/50 ⭐) - C++
 
 I have a lot of work to do :')
+
+WRT to the ones I didn't finish yet, I always run out of steam on the daily December puzzle grind. But I'll get back to them in time. I tend to do a bunch in bursts, then focus on some other hobby for a while.
